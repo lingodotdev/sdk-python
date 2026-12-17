@@ -7,7 +7,7 @@ plain text, objects, chat sequences, and HTML documents.
 
 import warnings
 
-__version__ = "1.5.0"
+__version__ = "1.5.1"
 
 from .engine import LingoDotDevEngine
 
