@@ -14,7 +14,8 @@ from .engine import LingoDotDevEngine
 warnings.warn(
     "lingodotdev is deprecated and stops working on 29 January 2027. "
     "Use lingo-sdk instead: pip install lingo-sdk. "
-    "See https://lingo.dev/en/docs/sdk/python",
+    "See https://lingo.dev/en/docs/sdk/python. "
+    "To move existing code, see https://lingo.dev/en/docs/sdk/python/migrate-from-v0",
     FutureWarning,
     stacklevel=2,
 )
