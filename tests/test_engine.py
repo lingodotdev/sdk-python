@@ -654,7 +654,7 @@ class TestIntegration:
     def teardown_method(self):
         """Clean up engine client"""
         if self.engine._client and not self.engine._client.is_closed:
-            asyncio.get_event_loop().run_until_complete(self.engine.close())
+            asyncio.run(self.engine.close())
 
     def test_default_api_url(self):
         """Test that default api_url is api.lingo.dev"""
